@@ -49,7 +49,7 @@ Prices are NovAI list prices (0% platform markup) — see https://aiapi-pro.com/
 - It writes the **text**; your original screenshots are not embedded automatically — the Markdown references `Screenshot N`, and the app lets you preview which image that is. Add/attach the images in your help center manually.
 - It will not invent menu names or settings it cannot see; unclear details are marked `(verify)`.
 - It is a **draft**. A human should read the steps once against the real product before publishing.
-- It does not connect to Confluence/Notion/Intercom APIs (Pro roadmap: export presets).
+- It does not connect to Confluence/Notion/Intercom APIs .
 
 ## Self-host
 
@@ -64,15 +64,10 @@ python -m http.server 8080
 
 Or drop `index.html` on any static host / internal wiki. The browser calls the API directly, so the API must allow cross-origin requests (NovAI's `/v1` does).
 
-## Pricing
+## Free & open source
 
-| Plan | Price | What you get |
-|---|---|---|
-| **Open source** | **$0** forever | Full app, up to 8 screenshots, BYOK, self-host; pay only your API provider |
-| **Pro** | **$12 / month** | Up to 30 screenshots per SOP, managed mode (no key setup), brand header/footer + export presets (Intercom, Confluence, Notion), priority email support (24h) |
-| **Self-host** | $0 + your infra | Clone, fork, embed under MIT |
+All NovAI apps are **free and open source (MIT)**. Bring your own API key (BYOK) or self-host; you only pay your API provider for tokens. There are no plans, subscriptions or hosted/managed service right now — paid plans will only be offered once billing is ready.
 
-To subscribe to Pro or ask a question: **support@aiapi-pro.com** (online subscription checkout is being finalized).
 
 ## Roadmap
 
